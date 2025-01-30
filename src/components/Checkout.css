@@ -1,0 +1,148 @@
+.checkout-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #d4f089e8;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #3a352f;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #3a352f;
+    font-size: 1.1rem;
+}
+
+.order-summary {
+    margin-top: 30px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.order-summary h5 {
+    font-size: 1.2rem;
+    color: #8b7c6a;
+    margin-bottom: 15px;
+}
+
+.order-summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.order-summary-table th,
+.order-summary-table td {
+    padding: 10px;
+    text-align: left;
+}
+
+.order-summary-table th {
+    background-color: #5c493d;
+    color: white;
+}
+
+.order-summary-table td {
+    background-color: #544d42;
+}
+
+.total {
+    text-align: right;
+    font-size: 1.2rem;
+    color: #3a352f;
+    font-weight: bold;
+}
+
+.payment-form {
+    background-color: #fff;
+    padding: 30px 30px;
+    margin-top: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.payment-form h5 {
+    font-size: 1.5rem;
+    color: #3a352f;
+    margin-bottom: 35px;
+}
+
+.payment-form p {
+    font-size: 1rem;
+    color: #665c50;
+    margin-bottom: 10px;
+}
+
+.input-field {
+    position: relative;
+    margin-bottom: 25px; /* Aumentamos el espacio entre campos */
+}
+
+.input-field label {
+    font-size: 1.1rem; /* Tamaño de fuente un poco más grande para los títulos */
+    color: #5c493d;
+    margin-bottom: 5px; /* Espaciado adicional entre el título y el campo */
+    display: block; /* Asegura que el label esté en una línea separada */
+}
+
+.input-field input {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: border 0.3s;
+}
+
+.input-field input:focus {
+    border-color: #5c493d;
+}
+
+.input-field label {
+    position: relative;
+    top: 10px;
+    left: 12px;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-field input:focus + label,
+.input-field input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 12px;
+    font-size: 0.9rem;
+    color: #5c493d;
+}
+
+/* Ajuste para separar la información de pago */
+.payment-methods {
+    margin-top: 40px; /* Separación entre los diferentes métodos de pago */
+}
+
+.payment-methods label {
+    margin-right: 15px; /* Espacio entre las opciones */
+}
+
+.btn-pay {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+    background-color: #80d3bb;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-pay:hover {
+    background-color: #5c493d;
+}
