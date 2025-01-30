@@ -11,7 +11,7 @@ function LoginForm({ setUser, setIsAdmin }) {
 
         // Realizar la petición al backend para autenticar al usuario
         try {
-            const response = await axios.post("http://localhost:8091/login", {
+            const response = await axios.post("http://18.118.139.4:3000/login", {
                 correo: username,  // Enviar el correo como 'correo'
                 contraseña: password  // Enviar la contraseña como 'contraseña'
             });

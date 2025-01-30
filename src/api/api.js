@@ -1,7 +1,7 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8091/usuarios";
-const LOGIN_URL = "http://localhost:8091/login";
+const API_URL = "http://18.118.139.44/usuarios";
+const LOGIN_URL = "http://18.118.139.4/login";
 
 // Configurar axios para enviar cookies de sesión
 axios.defaults.withCredentials = true; // Asegúrate de que las cookies se envíen en cada solicitud
