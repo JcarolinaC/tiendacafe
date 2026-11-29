@@ -19,8 +19,13 @@ function App() {
 
   // Cargar el carrito desde el localStorage cuando se monta el componente
   useEffect(() => {
-    const storedCart = JSON.parse(localStorage.getItem('cart')) || [];
-    setCart(storedCart);
+    try {
+      const storedCart = JSON.parse(localStorage.getItem('cart'));
+      setCart(Array.isArray(storedCart) ? storedCart : []);
+    } catch {
+      setCart([]); // localStorage corrupto o vacío: carrito vacío
+      localStorage.removeItem('cart');
+    }
   }, []);
 
   // Función para agregar productos al carrito
